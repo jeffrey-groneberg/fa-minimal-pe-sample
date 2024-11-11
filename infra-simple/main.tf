@@ -229,7 +229,7 @@ resource "azurerm_linux_function_app" "fa" {
     type = "SystemAssigned"
   }
 
-  depends_on = [azurerm_private_endpoint.storage_pe_blob, azurerm_private_endpoint.storage_pe_file]
+  depends_on = [azurerm_private_endpoint.storage_pe_blob, azurerm_private_endpoint.storage_pe_file, azurerm_private_endpoint.storage_pe_queue]
 }
 
 # App Service Plan
